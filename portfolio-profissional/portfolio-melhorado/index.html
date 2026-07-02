@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio de Mateus Santos de Oliveira — Desenvolvedor em formação, estudante de Análise e Desenvolvimento de Sistemas na UCB." />
+  <title>Mateus Santos — Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░ HEADER ░░ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <span class="header-logo">&lt;Mateus /&gt;</span>
+      <nav class="header-nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#formacao">Formação</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ░░ HERO ░░ -->
+  <section class="hero">
+    <div class="container hero-inner">
+
+      <div class="hero-photo-wrap">
+        <img src="IMG/foto.jpeg" alt="Foto de Mateus Santos de Oliveira" class="hero-photo" />
+      </div>
+
+      <div class="hero-text">
+        <span class="hero-eyebrow">👋 Olá, eu sou</span>
+        <h1 class="hero-name">Mateus Santos<br/><span class="hero-sobrenome">de Oliveira</span></h1>
+        <h2 class="hero-role">Desenvolvedor em Formação</h2>
+        <p class="hero-desc">
+          Estudante de Análise e Desenvolvimento de Sistemas na UCB — apaixonado por tecnologia,
+          sempre em busca de aprender e crescer na área de TI.
+        </p>
+        <div class="hero-btns">
+          <a href="#contato" class="btn-primary">Entrar em contato</a>
+          <a href="#sobre" class="btn-outline">Ver portfólio</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ░░ CONTEÚDO PRINCIPAL ░░ -->
+  <main class="container main-grid">
+
+    <!-- COLUNA ESQUERDA -->
+    <div class="col-main">
+
+      <!-- Sobre mim -->
+      <section class="card" id="sobre">
+        <div class="card-header">
+          <span class="card-icon">🧑‍💻</span>
+          <h3>Sobre mim</h3>
+        </div>
+        <p>
+          Tenho 18 anos e estou iniciando minha trajetória na área de Tecnologia da Informação.
+          Tenho grande interesse em aprender continuamente e desenvolver minhas habilidades técnicas
+          e profissionais, buscando crescimento na área de TI. Sou dedicado, curioso e comprometido
+          com a qualidade do que produzo.
+        </p>
+      </section>
+
+      <!-- Formação -->
+      <section class="card" id="formacao">
+        <div class="card-header">
+          <span class="card-icon">🎓</span>
+          <h3>Formação Acadêmica</h3>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-status em-andamento">Em andamento</span>
+              <h4>Análise e Desenvolvimento de Sistemas</h4>
+              <p class="timeline-inst">Universidade Católica de Brasília — UCB</p>
+              <p class="timeline-desc">Graduação tecnológica com foco em desenvolvimento de software, banco de dados, redes e programação.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-status concluido">Concluído</span>
+              <h4>Ensino Médio</h4>
+              <p class="timeline-inst">Escola Pública — Brasília, DF</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Habilidades -->
+      <section class="card" id="habilidades">
+        <div class="card-header">
+          <span class="card-icon">⚡</span>
+          <h3>Habilidades</h3>
+        </div>
+
+        <div class="skills-group">
+          <p class="skills-label">Front-end</p>
+          <div class="skills-tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Responsividade</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <p class="skills-label">Ferramentas</p>
+          <div class="skills-tags">
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">VS Code</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <p class="skills-label">Soft Skills</p>
+          <div class="skills-tags">
+            <span class="tag tag-soft">Comunicação</span>
+            <span class="tag tag-soft">Trabalho em equipe</span>
+            <span class="tag tag-soft">Aprendizado contínuo</span>
+            <span class="tag tag-soft">Proatividade</span>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- COLUNA DIREITA (sidebar) -->
+    <aside class="col-side" id="contato">
+
+      <div class="card">
+        <div class="card-header">
+          <span class="card-icon">📬</span>
+          <h3>Contato</h3>
+        </div>
+
+        <ul class="contact-list">
+          <li>
+            <span class="contact-icon">✉️</span>
+            <div>
+              <p class="contact-label">E-mail</p>
+              <a href="mailto:mateusenela096@gmail.com" class="contact-value">mateusenela096@gmail.com</a>
+            </div>
+          </li>
+          <li>
+            <span class="contact-icon">📞</span>
+            <div>
+              <p class="contact-label">Telefone</p>
+              <a href="tel:+5561986489448" class="contact-value">(61) 98648-9448</a>
+            </div>
+          </li>
+          <li>
+            <span class="contact-icon">📍</span>
+            <div>
+              <p class="contact-label">Localização</p>
+              <p class="contact-value">Samambaia Sul, Brasília — DF</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <span class="card-icon">🔗</span>
+          <h3>Redes</h3>
+        </div>
+        <div class="social-links">
+          <a href="https://linkedin.com/in/" target="_blank" class="social-btn linkedin">
+            <span>in</span> LinkedIn
+          </a>
+          <a href="https://github.com/" target="_blank" class="social-btn github">
+            <span>&lt;/&gt;</span> GitHub
+          </a>
+        </div>
+      </div>
+
+      <div class="card card-disponivel">
+        <p class="disponivel-dot"></p>
+        <p class="disponivel-texto">Disponível para<br/><strong>oportunidades</strong></p>
+      </div>
+
+    </aside>
+  </main>
+
+  <!-- ░░ RODAPÉ ░░ -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Mateus Santos de Oliveira · Feito com HTML & CSS</p>
+    </div>
+  </footer>
+
+</body>
+</html>
